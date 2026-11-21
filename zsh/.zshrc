@@ -113,7 +113,7 @@ then
     eval $(wsl2-ssh-agent)
 fi
 
-eval "$(keychain --quiet add --eval "${KEYCHAIN_KEYS[@]}")"
+eval "$(keychain --quiet add --immediate --eval "${KEYCHAIN_KEYS[@]}")"
 # macOS workaround for fzf
 if [[ "${FZF_ALT_C_COMMAND-x}" != "" ]]; then
     bindkey "^F" fzf-cd-widget
