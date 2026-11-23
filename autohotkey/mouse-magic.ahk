@@ -85,14 +85,6 @@ LWin & XButton1::Send "{Media_Prev}"
 LWin & XButton2::Send "{Media_Next}"
 
 
-;==========================================================
-; VOLUME CONTROLS
-;==========================================================
-
-LWin & WheelUp::Send "{Volume_Up}"
-LWin & WheelDown::Send "{Volume_Down}"
-
-
 ; VIM Motions in alt-tab
 
 ; hjkl arrowing binds for Task Switcher
